@@ -1,0 +1,36 @@
+🤖 BOT COMMANDS LIST
+
+👤 USER COMMANDS
+/start - Start the bot & Register
+/start [id] - Join via Referral link
+
+👮 ADMIN COMMANDS
+/admin - Open Admin Control Panel (Categories, Products, Stock, Discounts, Users)
+/addcat [name] - Create new category
+/addstock - Open Stock Wizard
+/editprice [id] [price] - Change price
+/addbalance [amt] [id] - Add balance ($10 for USDT)
+/adddiscount [%] [id] - Set custom discount
+/deldiscount [id] - Remove discount
+/authorize [id] - Grant unlimited access
+/unauthorize [id] - Remove unlimited access
+/users - Manage Users (Alt: /admin -> 👥 Users)
+/broadcast - Broadcast message to all users
+/extractstock - Extract stock to file (Admin only)
+/settopic [sold|stock|vouch|alert] - Bind log topic (reply inside that topic)
+
+🖼️ PAYMENT QR SETUP (Reply to Image)
+/setqr - Set UPI QR
+/qrtrc20 - Set TRC20 QR
+/qrbep20 - Set BEP20 QR
+/qrpoly - Set Polygon QR
+/qrton - Set TON QR
+
+💳 PAYMENT ADDRESS SETUP
+/setupi [upi_id] - Set UPI ID text
+/settrc20 [address] - Set USDT TRC20 address
+/setbep20 [address] - Set USDT BEP20 address
+/setpoly [address] - Set USDT Polygon address
+/setton [address] - Set TON address
+/settonmemo [tag] - Set TON memo/tag
+/payconfig - View saved payment config

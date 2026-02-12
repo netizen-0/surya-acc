@@ -1,0 +1,13 @@
+# Copy this file to `config_local.py` and fill values.
+# `config_local.py` is ignored by git (see `.gitignore`).
+
+# Telegram API (get from https://my.telegram.org)
+API_ID = 0
+API_HASH = ""
+
+# Bot token (get/revoke via @BotFather)
+BOT_TOKEN = ""
+
+# Optional: MongoDB (leave empty to use SQLite)
+MONGO_URI = "mongodb+srv://suryaofficial847226_db_user:<surya>@cluster0.i0ibteb.mongodb.net/?appName=Cluster0"
+

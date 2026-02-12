@@ -1,0 +1,10 @@
+telethon
+cryptg
+hachoir
+pillow
+qrcode
+requests
+# MongoDB Support
+pymongo
+dnspython
+certifi

@@ -1,0 +1,6 @@
+.env
+config_local.py
+*.session
+*.session-journal
+__pycache__/
+.bot_instance.lock
